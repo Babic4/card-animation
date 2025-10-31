@@ -20,6 +20,10 @@
   --hidden: 0;
 }
 
+@theme {
+  --color-primary: var(--primary);
+}
+
 * {
   box-sizing: border-box;
 }

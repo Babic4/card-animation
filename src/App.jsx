@@ -1,6 +1,7 @@
 // libraries
 import { Activity, useState, useRef, useEffect } from 'react'
 import { motion } from 'motion/react'
+import { CircleFadingArrowUp } from 'lucide-react'
 
 // components
 import { Tabs, TabsList, TabsTrigger } from './ui/tabs'
@@ -79,14 +80,14 @@ function App() {
               </TabsList>
             </Tabs>
           </div>
-          <div className='text-[0.775rem] text-(--primary) font-medium mt-8'>
+          <div className='bg-primary/20 flex items-center justify-center gap-1 text-primary rounded-full w-min px-2 py-1 pr-3 text-xs font-medium mt-8 mx-auto text-nowrap'>
+            <CircleFadingArrowUp size='15' />
             New feature
           </div>
           <h2 className='text-4xl font-medium mt-2'>Animated cards</h2>
           <p className='mt-6 mx-auto max-w-xl'>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis
-            sint accusantium ad, unde dolore laborum error eos officia nisi
-            ducimus.
+            Animated cards enhance user interfaces by smoothly transitioning
+            between states, engaging users with dynamic visual feedback.
           </p>
           <div className='mt-12 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-3'>
             <Activity mode={type === 'vanilla' ? 'visible' : 'hidden'}>

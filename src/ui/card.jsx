@@ -25,7 +25,7 @@ const iconsMap = {
 export const Card = ({ card }) => {
   return (
     <div className='relative z-10 rounded-lg bg-gray-50 p-4 transition duration-200 hover:bg-transparent md:p-5 dark:bg-neutral-800 text-start'>
-      <div className='flex items-center gap-2 text-(--primary)'>
+      <div className='flex items-center gap-2 text-primary'>
         {iconsMap[card.icon]}
       </div>
       <h3 className='mt-4 mb-2 text-lg font-medium'>{card.title}</h3>
