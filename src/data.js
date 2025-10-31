@@ -46,7 +46,7 @@ export const cards = [
     icon: 'snowflake',
     title: 'Snowflake',
     message:
-      'Lightweight and precise performance layer that keeps your system stable under any cold start.',
+      'Lightweight and precise performance layer that keeps your system stable under any cold start application.',
   },
   {
     id: 8,
