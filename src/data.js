@@ -41,4 +41,25 @@ export const cards = [
     message:
       'A clear tree-based structure that simplifies navigation and organizes complex hierarchies.',
   },
+  {
+    id: 7,
+    icon: 'snowflake',
+    title: 'Snowflake',
+    message:
+      'Lightweight and precise performance layer that keeps your system stable under any cold start.',
+  },
+  {
+    id: 8,
+    icon: 'pyramid',
+    title: 'Pyramid',
+    message:
+      'A solid foundation of layered modules built for scalability, clarity, and long-term maintainability.',
+  },
+  {
+    id: 9,
+    icon: 'package',
+    title: 'Package',
+    message:
+      'Streamlined deployment bundle that delivers updates instantly and keeps all dependencies in sync.',
+  },
 ]

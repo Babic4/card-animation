@@ -1,7 +1,6 @@
 // libraries
 import { Activity, useState, useRef, useEffect } from 'react'
-import { AnimatePresence, motion } from 'motion/react'
-import { Battery, Blocks, Bean, Bubbles, Rabbit, TreePine } from 'lucide-react'
+import { motion } from 'motion/react'
 
 // components
 import { Tabs, TabsList, TabsTrigger } from './ui/tabs'
@@ -125,25 +124,29 @@ function App() {
                     className='relative'
                     onMouseEnter={() => setHoveredIndex(idx)}
                   >
-                    <AnimatePresence>
-                      {hoveredIndex === idx && (
-                        <motion.div
-                          className='absolute inset-0 z-0'
-                          layoutId='hoverBackground'
-                          initial={{ opacity: 0 }}
-                          animate={{
-                            opacity: 0.25,
-                            transition: { duration: 0.15 },
-                          }}
-                          exit={{
-                            opacity: 0,
-                            transition: { duration: 0.15 },
-                          }}
-                        >
-                          <div className='absolute inset-0 z-10 m-auto h-full w-full rounded-lg border border-(--pattern-fg) bg-white bg-[image:repeating-linear-gradient(315deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_0,_transparent_50%)] bg-[size:10px_10px] dark:bg-neutral-900'></div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
+                    {hoveredIndex === idx && (
+                      <motion.div
+                        className='absolute inset-0 z-0 bg-amber-300 rounded-lg'
+                        layoutId='hoverBackground'
+                        initial={{ opacity: 0 }}
+                        animate={{
+                          opacity: 0.25,
+                          transition: {
+                            duration: 0.18,
+                            ease: [0.22, 0.61, 0.36, 1],
+                          },
+                        }}
+                        exit={{
+                          opacity: 0,
+                          transition: {
+                            duration: 0.18,
+                            ease: [0.22, 0.61, 0.36, 1],
+                          },
+                        }}
+                      >
+                        <div className='absolute inset-0 z-10 m-auto h-full w-full rounded-lg border border-(--pattern-fg) bg-white bg-[image:repeating-linear-gradient(315deg,_var(--pattern-fg)_0,_var(--pattern-fg)_1px,_transparent_0,_transparent_50%)] bg-[size:10px_10px] dark:bg-neutral-900'></div>
+                      </motion.div>
+                    )}
                     <Card card={card} />
                   </div>
                 )
